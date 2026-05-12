@@ -35,6 +35,12 @@ body {
   border-radius: 12px;
   border: 1px solid var(--creepy-purple);
   box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+  transition: opacity 1s ease-out;
+  opacity: 1;
+}
+
+#ui-layer.fade-out {
+  opacity: 0;
 }
 
 h1 {
